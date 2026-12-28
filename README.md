@@ -26,14 +26,14 @@
 
 | # | Challenge | Vibe | Difficulty | Status |
 | :---: | :--- | :--- | :---: | :---: |
-| `01` | [`alchemists-ledger`](./alchemists-ledger) | Ink-stained formula | 🟢 Easy | ✅ Ready |
-| `02` | [`two-time-pad`](./two-time-pad) | Identical blindfolds | 🟡 Medium | ✅ Ready |
-| `03` | [`casino-royale-prng`](./casino-royale-prng) | House tells | 🔴 Hard | ✅ Ready |
-| `04` | [`matryoshka-transmission`](./matryoshka-transmission) | Layered shells | 🟢 Easy | ✅ Ready |
-| `05` | [`the-royal-archivist`](./the-royal-archivist) | Court registers | 🟡 Medium | ✅ Ready |
-| `06` | [`tiny-exponent-vault`](./tiny-exponent-vault) | Oversized frame | 🔴 Hard | ✅ Ready |
-| `07` | [`broken-terminal`](./broken-terminal) | Console static | 🔴 Hard | ✅ Ready |
-| `08` | [`lazy-oracle`](./lazy-oracle) | Impatient vault | 🔴 Hard | ✅ Ready |
+| `01` | `alchemists-ledger`| Ink-stained formula | 🟢 Easy | ✅ Ready |
+| `02` | `two-time-pad` | Identical blindfolds | 🟡 Medium | ✅ Ready |
+| `03` | `casino-royale-prng` | House tells | 🔴 Hard | ✅ Ready |
+| `04` | `matryoshka-transmission` | Layered shells | 🟢 Easy | ✅ Ready |
+| `05` | `the-royal-archivist` | Court registers | 🟡 Medium | ✅ Ready |
+| `06` | `tiny-exponent-vault`| Oversized frame | 🔴 Hard | ✅ Ready |
+| `07` | `broken-terminal` | Console static | 🔴 Hard | ✅ Ready |
+| `08` | `lazy-oracle` | Impatient vault | 🔴 Hard | ✅ Ready |
 
 > [!NOTE]
 > **Flag Format:** `Securinets{...}` · **Spoiler Policy:** No hints or algos inside challenge READMEs.
